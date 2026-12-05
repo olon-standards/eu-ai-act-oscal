@@ -86,7 +86,7 @@ The prohibitions profile is a precondition for all the others, not an alternativ
   assessment use — not quotations. Where a statement and the Official Journal text
   differ, [the Official Journal text](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng)
   governs. Every control links to it.
-- **Not complete.** 50 of the Act's 113 articles are modelled: the operator-facing ones.
+- **Not complete.** 41 of the Act's articles are modelled, as 50 controls: the operator-facing ones.
   Institutional articles (notified-body designation, governance bodies, the EU database,
   Commission procedure) are out of scope. [`docs/SCOPE.md`](docs/SCOPE.md) lists exactly
   what is in and out, and why.
@@ -103,7 +103,7 @@ claim that no OSCAL work existed before this project. Adjacent work includes
 [Venturalitica SDK](https://github.com/Venturalitica/venturalitica-sdk) (Apache-2.0)
 which carries an OSCAL assessment-plan contract over Articles 9–15 with property extensions,
 built as a research artifact. It is profile- and assessment-plan-shaped rather than a
-catalog, and covers seven articles to this catalog's fifty — but it got there first on
+catalog, and covers seven articles to this catalog's forty-one — but it got there first on
 the assessment-plan side. The
 [secops-ng framework](https://github.com/secops-ng/secops-ng-framework) also published
 EU AI Act OSCAL component-definition content before this catalog, mapping implemented

@@ -86,7 +86,8 @@ The prohibitions profile is a precondition for all the others, not an alternativ
   assessment use — not quotations. Where a statement and the Official Journal text
   differ, [the Official Journal text](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng)
   governs. Every control links to it.
-- **Not complete.** 41 of the Act's articles are modelled, as 50 controls: the operator-facing ones.
+- **Not complete.** 41 of the Act's articles are modelled, the operator-facing ones, as 50
+  controls: Article 5 has one control per prohibition.
   Institutional articles (notified-body designation, governance bodies, the EU database,
   Commission procedure) are out of scope. [`docs/SCOPE.md`](docs/SCOPE.md) lists exactly
   what is in and out, and why.

@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Erratum: the README said that 50 of the Act's 113 articles are modelled. The catalog has
+  50 controls covering 41 distinct articles, because Article 5 has one control per
+  prohibition. The catalog itself is unchanged.
+
 ## 0.1.1 — 2026-08-09
 
 Legal-accuracy and release-hardening update.
